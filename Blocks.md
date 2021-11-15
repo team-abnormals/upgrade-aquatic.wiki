@@ -1,6 +1,6 @@
 ## Building Blocks
 
-### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/block/river_planks.png) Driftwood Planks
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/block/driftwood_planks.png) Driftwood Planks
 `upgrade_aquatic:driftwood_planks`
 `upgrade_aquatic:driftwood_slab`
 `upgrade_aquatic:driftwood_stairs`
