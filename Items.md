@@ -86,3 +86,8 @@ Raw Perch is dropped by Perch. It fills 2 [Hunger](https://minecraft.fandom.com/
 `upgrade_aquatic:cooked_Perch`
 
 Cooked Perch is obtained from cooking Raw Perch in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 5 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 7 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/mulberry.png) Mulberry
+`upgrade_aquatic:mulberry`
+
+Mulberries are picked from Mulberry Vines. They can be placed up to 2 times on the underside of any [Leaves](https://minecraft.fandom.com/wiki/Leaves). It fills 3 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 1 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
