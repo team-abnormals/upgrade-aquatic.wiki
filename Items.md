@@ -55,7 +55,7 @@ Boiled Blue Pickerelweed is obtained from cooking Blue Pickerelweed in a [Furnac
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/purple_pickerelweed_boiled.png) Boiled Purple Pickerelweed
 `upgrade_aquatic:boiled_purple_pickerelweed`
  
-Boiled Purple Pickerelweed is obtained from cooking Blue Pickerelweed in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It can be eaten even at full hunger. It fills 3 Hunger points, provides 0 Saturation, and restores 3 [Air](https://minecraft.fandom.com/wiki/Damage#Drowning), providing more Hunger than [Air](https://minecraft.fandom.com/wiki/Damage#Drowning).
+Boiled Purple Pickerelweed is obtained from cooking Blue Pickerelweed in a Furnace, Smoker, or Campfire. It can be eaten even at full hunger. It fills 3 Hunger points, provides 0 Saturation, and restores 3 [Air](https://minecraft.fandom.com/wiki/Damage#Drowning), providing more Hunger than [Air](https://minecraft.fandom.com/wiki/Damage#Drowning).
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/pike.png) Raw Pike
 `upgrade_aquatic:pike`
@@ -65,7 +65,7 @@ Raw Pike is dropped by any Pike. It fills 3 Hunger points and provides 3 Saturat
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/cooked_pike.png) Cooked Pike
 `upgrade_aquatic:cooked_pike`
 
-Cooked Pike is obtained from cooking Raw Pike in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 8 Hunger points and provides 8 Saturation.
+Cooked Pike is obtained from cooking Raw Pike in a Furnace, Smoker, or Campfire. It fills 8 Hunger points and provides 8 Saturation.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/lionfish.png) Raw Lionfish
 `upgrade_aquatic:lionfish`
@@ -75,7 +75,7 @@ Raw Lionfish is dropped by Lionfish. It fills 2 Hunger points, provides 3 Satura
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/cooked_lionfish.png) Cooked Lionfish
 `upgrade_aquatic:cooked_lionfish`
 
-Cooked Lionfish is obtained from cooking Raw Lionfish in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 6 Hunger points and provides 7 Saturation.
+Cooked Lionfish is obtained from cooking Raw Lionfish in a Furnace, Smoker, or Campfire. It fills 6 Hunger points and provides 7 Saturation.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/perch.png) Raw Perch
 `upgrade_aquatic:perch`
@@ -85,7 +85,7 @@ Raw Perch is dropped by Perch. It fills 2 Hunger points and provides 2 Saturatio
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/cooked_perch.png) Cooked Perch
 `upgrade_aquatic:cooked_Perch`
 
-Cooked Perch is obtained from cooking Raw Perch in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 5 Hunger points and provides 7 Saturation.
+Cooked Perch is obtained from cooking Raw Perch in a Furnace, Smoker, or Campfire. It fills 5 Hunger points and provides 7 Saturation.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/mulberry.png) Mulberry
 `upgrade_aquatic:mulberry`
@@ -105,4 +105,4 @@ Mulberry Bread is crafted from a Mulberry Jam Bottle and [Bread](https://minecra
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/mulberry_pie.png) Mulberry Pie
 `upgrade_aquatic:mulberry_pie`
 
-Mulberry Pies are crafted from Mulberries, [Sugar](https://minecraft.fandom.com/wiki/Sugar), and any [Egg](https://minecraft.fandom.com/wiki/Egg). It fills 7 Hunger points and provides 6 Saturation.
+Mulberry Pies are crafted from Mulberries, Sugar, and any [Egg](https://minecraft.fandom.com/wiki/Egg). It fills 7 Hunger points and provides 6 Saturation.
