@@ -1,0 +1,46 @@
+## Miscellaneous
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/squid_bucket.png) Bucket of Squid
+`upgrade_aquatic:squid_bucket`
+ 
+Squids can be stored inside of a bucket if right clicked with a water bucket in hand.
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/glow_squid_bucket.png) Bucket of Glow Squid
+`upgrade_aquatic:glow_squid_bucket`
+ 
+Glow Squids can be stored inside of a bucket if right clicked with a water bucket in hand.
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/nautilus_bucket.png) Bucket of Nautilus
+`upgrade_aquatic:nautilus_bucket`
+ 
+Nautiluses can be stored inside of a bucket if right clicked with a water bucket in hand.
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/pike_bucket_1.png) Bucket of Pike
+`upgrade_aquatic:pike_bucket`
+ 
+Pike can be stored inside of a bucket if right clicked with a water bucket in hand.
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/lionfish_bucket.png) Bucket of Lionfish
+`upgrade_aquatic:lionfish_bucket`
+ 
+Lionfish can be stored inside of a bucket if right clicked with a water bucket in hand.
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/perch_bucket.png) Bucket of Perch
+`upgrade_aquatic:perch_bucket`
+ 
+Perch can be stored inside of a bucket if right clicked with a water bucket in hand.
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/glowing_ink_sac.png) Glowing Ink Sac
+`upgrade_aquatic:glowing_ink_sac`
+ 
+Glowing Ink Sacs can be used on a sign to make the text emissive. To reverse this, use an ink sac on the same sign.
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/blue_pickerelweed_boiled.png) Boiled Blue Pickerelweed
+`upgrade_aquatic:boiled_blue_pickerelweed`
+ 
+Boiled Blue Pickerelweed is obtained from cooking Blue Pickerelweed in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It can be eaten even at full hunger. It fills 2 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points, provides 0 [Saturation](https://minecraft.fandom.com/wiki/Saturation), and restores 4 [Air](https://minecraft.fandom.com/wiki/Damage#Drowning), providing more [Air](https://minecraft.fandom.com/wiki/Damage#Drowning) than [Hunger](https://minecraft.fandom.com/wiki/Hunger).
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/purple_pickerelweed_boiled.png) Boiled Purple Pickerelweed
+`upgrade_aquatic:boiled_purple_pickerelweed`
+ 
+Boiled Purple Pickerelweed is obtained from cooking Blue Pickerelweed in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It can be eaten even at full hunger. It fills 3 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points, provides 0 [Saturation](https://minecraft.fandom.com/wiki/Saturation), and restores 3 [Air](https://minecraft.fandom.com/wiki/Damage#Drowning), providing more [Hunger](https://minecraft.fandom.com/wiki/Hunger) than [Air](https://minecraft.fandom.com/wiki/Damage#Drowning).
