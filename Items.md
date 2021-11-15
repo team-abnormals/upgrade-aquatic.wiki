@@ -40,6 +40,11 @@ Glowing Ink Sacs can be used on a sign to make the text emissive. To reverse thi
  
 Prismarine Rods are crafted from [Prismarine Shards](https://minecraft.fandom.com/wiki/Prismarine_Shard), and are used to craft a [Trident](https://minecraft.fandom.com/wiki/Trident).
 
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/thrasher_tooth.png) Thrasher Tooth
+`upgrade_aquatic:thrasher_tooth`
+ 
+Thrasher Teeth are dropped by Thrashers and Great Thrashers, and are used to craft a [Trident](https://minecraft.fandom.com/wiki/Trident).
+
 ## Foodstuffs
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/blue_pickerelweed_boiled.png) Boiled Blue Pickerelweed
@@ -51,3 +56,13 @@ Boiled Blue Pickerelweed is obtained from cooking Blue Pickerelweed in a [Furnac
 `upgrade_aquatic:boiled_purple_pickerelweed`
  
 Boiled Purple Pickerelweed is obtained from cooking Blue Pickerelweed in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It can be eaten even at full hunger. It fills 3 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points, provides 0 [Saturation](https://minecraft.fandom.com/wiki/Saturation), and restores 3 [Air](https://minecraft.fandom.com/wiki/Damage#Drowning), providing more [Hunger](https://minecraft.fandom.com/wiki/Hunger) than [Air](https://minecraft.fandom.com/wiki/Damage#Drowning).
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/pike.png) Raw Pike
+`upgrade_aquatic:pike`
+
+Raw Pike is dropped by any Pike. It fills 3 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 3 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/cooked_pike.png) Cooked Pike
+`upgrade_aquatic:cooked_pike`
+
+Cooked Pike is obtained from cooking Raw Pike in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 8 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 8 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
