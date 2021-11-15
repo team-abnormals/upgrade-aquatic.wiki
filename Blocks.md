@@ -44,6 +44,8 @@ Brown planks crafted from River Logs. Can be crafted into slabs, stairs, fences,
  
 A brown log covered in diagonal stripes found beside rivers. Can be stripped or crafted into wood. Works as a log in recipes.
 
+## Decoration Blocks
+
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/block/river_sapling.png) River Sapling
 `upgrade_aquatic:river_sapling`
 `upgrade_aquatic:potted_river_sapling`
