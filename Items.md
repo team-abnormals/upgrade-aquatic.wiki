@@ -66,3 +66,13 @@ Raw Pike is dropped by any Pike. It fills 3 [Hunger](https://minecraft.fandom.co
 `upgrade_aquatic:cooked_pike`
 
 Cooked Pike is obtained from cooking Raw Pike in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 8 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 8 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/lionfish.png) Raw Lionfish
+`upgrade_aquatic:lionfish`
+
+Raw Lionfish is dropped by Lionfish. It fills 2 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points, provides 3 [Saturation](https://minecraft.fandom.com/wiki/Saturation), gives 27 seconds of [Nausea III](https://minecraft.fandom.com/wiki/Nausea), and gives 16 seconds of [Poison IV](https://minecraft.fandom.com/wiki/Poison)
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/cooked_lionfish.png) Cooked Lionfish
+`upgrade_aquatic:cooked_lionfish`
+
+Cooked Lionfish is obtained from cooking Raw Lionfish in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 6 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 7 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
