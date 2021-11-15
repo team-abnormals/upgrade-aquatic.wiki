@@ -46,11 +46,11 @@ A brown log covered in diagonal stripes found beside rivers. Can be stripped or 
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/block/river_sapling.png) River Sapling
 `upgrade_aquatic:river_sapling`
+`upgrade_aquatic:potted_river_sapling`
  
-River Saplings have a 10% chance of dropping from River Leaves. When placed, it will grow into a River Tree.
+River Saplings have a 10% chance of dropping from River Leaves. When placed, it will grow into a River Tree. River Saplings can be placed into a [Flower Pot](https://minecraft.fandom.com/wiki/Flower_Pot).
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/block/river_leaves.png) River Leaves
 `upgrade_aquatic:river_leaves`
-`upgrade_aquatic:potted_river_sapling`
  
-River Leaves have a 10% chance of dropping a River Sapling, and a 2% chance of dropping a [Stick](https://minecraft.fandom.com/wiki/Stick). River Saplings can be placed into a [Flower Pot](https://minecraft.fandom.com/wiki/Flower_Pot).
+River Leaves have a 10% chance of dropping a River Sapling, and a 2% chance of dropping a [Stick](https://minecraft.fandom.com/wiki/Stick).
