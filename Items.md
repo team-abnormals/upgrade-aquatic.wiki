@@ -101,3 +101,8 @@ Mulberry Jam Bottles are crafted from Mulberries, [Sugar](https://minecraft.fand
 `upgrade_aquatic:mulberry_bread`
 
 Mulberry Bread is crafted from a Mulberry Jam Bottle and [Bread](https://minecraft.fandom.com/wiki/Bread). It fills 9 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 4 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/mulberry_pie.png) Mulberry Pie
+`upgrade_aquatic:mulberry_pie`
+
+Mulberry Pies are crafted from Mulberries, [Sugar](https://minecraft.fandom.com/wiki/Sugar), and [any Egg](https://minecraft.fandom.com/wiki/Egg). It fills 7 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 6 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
