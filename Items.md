@@ -3,37 +3,42 @@
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/squid_bucket.png) Bucket of Squid
 `upgrade_aquatic:squid_bucket`
  
-Squids can be stored inside of a bucket if right clicked with a water bucket in hand.
+Squids can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/glow_squid_bucket.png) Bucket of Glow Squid
 `upgrade_aquatic:glow_squid_bucket`
  
-Glow Squids can be stored inside of a bucket if right clicked with a water bucket in hand.
+Glow Squids can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/nautilus_bucket.png) Bucket of Nautilus
 `upgrade_aquatic:nautilus_bucket`
  
-Nautiluses can be stored inside of a bucket if right clicked with a water bucket in hand.
+Nautiluses can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/pike_bucket_1.png) Bucket of Pike
 `upgrade_aquatic:pike_bucket`
  
-Pike can be stored inside of a bucket if right clicked with a water bucket in hand.
+Pike can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/lionfish_bucket.png) Bucket of Lionfish
 `upgrade_aquatic:lionfish_bucket`
  
-Lionfish can be stored inside of a bucket if right clicked with a water bucket in hand.
+Lionfish can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/perch_bucket.png) Bucket of Perch
 `upgrade_aquatic:perch_bucket`
  
-Perch can be stored inside of a bucket if right clicked with a water bucket in hand.
+Perch can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/glowing_ink_sac.png) Glowing Ink Sac
 `upgrade_aquatic:glowing_ink_sac`
  
-Glowing Ink Sacs can be used on a sign to make the text emissive. To reverse this, use an ink sac on the same sign.
+Glowing Ink Sacs can be used on a sign to make the text emissive. To reverse this, use an [Ink Sac](https://minecraft.fandom.com/wiki/Ink_Sac) on the same sign.
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/prismarine_rod.png) Prismarine Rod
+`upgrade_aquatic:prismarine_rod`
+ 
+Prismarine Rods are crafted from [Prismarine Shards](https://minecraft.fandom.com/wiki/Prismarine_Shard), and are used to craft a [Trident](https://minecraft.fandom.com/wiki/Trident).
 
 ## Foodstuffs
 
