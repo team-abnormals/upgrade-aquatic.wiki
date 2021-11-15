@@ -43,3 +43,13 @@ Brown planks crafted from River Logs. Can be crafted into slabs, stairs, fences,
 `upgrade_aquatic:river_wood`
  
 A brown log covered in diagonal stripes found beside rivers. Can be stripped or crafted into wood. Works as a log in recipes.
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/block/river_sapling.png) River Sapling
+`upgrade_aquatic:river_sapling`
+ 
+River Saplings have a 10% chance of dropping from River Leaves. When placed, it will grow into a River Tree.
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/block/river_leaves.png) River Leaves
+`upgrade_aquatic:river_leaves`
+ 
+River Leaves have a 10% chance of dropping a River Sapling, and a 2% chance of dropping a [Stick](https://minecraft.fandom.com/wiki/Stick)
