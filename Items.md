@@ -70,9 +70,19 @@ Cooked Pike is obtained from cooking Raw Pike in a [Furnace](https://minecraft.f
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/lionfish.png) Raw Lionfish
 `upgrade_aquatic:lionfish`
 
-Raw Lionfish is dropped by Lionfish. It fills 2 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points, provides 3 [Saturation](https://minecraft.fandom.com/wiki/Saturation), gives 27 seconds of [Nausea III](https://minecraft.fandom.com/wiki/Nausea), and gives 16 seconds of [Poison IV](https://minecraft.fandom.com/wiki/Poison)
+Raw Lionfish is dropped by Lionfish. It fills 2 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points, provides 3 [Saturation](https://minecraft.fandom.com/wiki/Saturation), gives 27 seconds of [Nausea III](https://minecraft.fandom.com/wiki/Nausea), and gives 16 seconds of [Poison IV](https://minecraft.fandom.com/wiki/Poison).
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/cooked_lionfish.png) Cooked Lionfish
 `upgrade_aquatic:cooked_lionfish`
 
 Cooked Lionfish is obtained from cooking Raw Lionfish in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 6 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 7 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/perch.png) Raw Perch
+`upgrade_aquatic:perch`
+
+Raw Perch is dropped by Perch. It fills 2 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 2 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/cooked_perch.png) Cooked Perch
+`upgrade_aquatic:cooked_Perch`
+
+Cooked Perch is obtained from cooking Raw Perch in a [Furnace](https://minecraft.fandom.com/wiki/Furnace), [Smoker](https://minecraft.fandom.com/wiki/Smoker), or [Campfire](https://minecraft.fandom.com/wiki/Campfire). It fills 5 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 7 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
