@@ -35,6 +35,8 @@ Perch can be stored inside of a bucket if right clicked with a water bucket in h
  
 Glowing Ink Sacs can be used on a sign to make the text emissive. To reverse this, use an ink sac on the same sign.
 
+## Foodstuffs
+
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/blue_pickerelweed_boiled.png) Boiled Blue Pickerelweed
 `upgrade_aquatic:boiled_blue_pickerelweed`
  
