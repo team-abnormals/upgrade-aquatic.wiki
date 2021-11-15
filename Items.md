@@ -91,3 +91,13 @@ Cooked Perch is obtained from cooking Raw Perch in a [Furnace](https://minecraft
 `upgrade_aquatic:mulberry`
 
 Mulberries are picked from Mulberry Vines. They can be placed up to 2 times on the underside of any [Leaves](https://minecraft.fandom.com/wiki/Leaves). It fills 3 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 1 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/mulberry_jam_bottle.png) Mulberry Jam Bottle
+`upgrade_aquatic:mulberry_jam_bottle`
+
+Mulberry Jam Bottles are crafted from Mulberries, [Sugar](https://minecraft.fandom.com/wiki/Sugar), and a [Glass Bottle](https://minecraft.fandom.com/wiki/Glass_Bottle). It fills 4 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 2 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
+
+### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/mulberry_bread.png) Mulberry Bread
+`upgrade_aquatic:mulberry_bread`
+
+Mulberry Bread is crafted from a Mulberry Jam Bottle and [Bread](https://minecraft.fandom.com/wiki/Bread). It fills 9 [Hunger](https://minecraft.fandom.com/wiki/Hunger) points and provides 4 [Saturation](https://minecraft.fandom.com/wiki/Saturation).
