@@ -8,27 +8,27 @@ Squids can be stored inside of a bucket if right clicked with a [Water Bucket](h
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/glow_squid_bucket.png) Bucket of Glow Squid
 `upgrade_aquatic:glow_squid_bucket`
  
-Glow Squids can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
+Glow Squids can be stored inside of a bucket if right clicked with a Water Bucket in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/nautilus_bucket.png) Bucket of Nautilus
 `upgrade_aquatic:nautilus_bucket`
  
-Nautiluses can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
+Nautiluses can be stored inside of a bucket if right clicked with a Water Bucket in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/pike_bucket_1.png) Bucket of Pike
 `upgrade_aquatic:pike_bucket`
  
-Pike can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
+Pike can be stored inside of a bucket if right clicked with a Water Bucket in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/bucket/lionfish_bucket.png) Bucket of Lionfish
 `upgrade_aquatic:lionfish_bucket`
  
-Lionfish can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
+Lionfish can be stored inside of a bucket if right clicked with a Water Bucket in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/perch_bucket.png) Bucket of Perch
 `upgrade_aquatic:perch_bucket`
  
-Perch can be stored inside of a bucket if right clicked with a [Water Bucket](https://minecraft.fandom.com/wiki/Water_Bucket) in hand.
+Perch can be stored inside of a bucket if right clicked with a Water Bucket in hand.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/glowing_ink_sac.png) Glowing Ink Sac
 `upgrade_aquatic:glowing_ink_sac`
