@@ -70,7 +70,7 @@ Cooked Pike is obtained from cooking Raw Pike in a Furnace, Smoker, or Campfire.
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/lionfish.png) Raw Lionfish
 `upgrade_aquatic:lionfish`
 
-Raw Lionfish is dropped by Lionfish. It fills 2 Hunger points, provides 1.2 Saturation, gives 16 seconds of [Nausea](https://minecraft.fandom.com/wiki/Nausea) III, and gives 27.5 seconds of [Poison](https://minecraft.fandom.com/wiki/Poison) IV.
+Raw Lionfish is dropped by Lionfish. It fills 2 Hunger points, provides 1.2 Saturation, and gives both 16 seconds of [Nausea](https://minecraft.fandom.com/wiki/Nausea) III and 27.5 seconds of [Poison](https://minecraft.fandom.com/wiki/Poison) IV.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/item/cooked_lionfish.png) Cooked Lionfish
 `upgrade_aquatic:cooked_lionfish`
