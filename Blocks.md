@@ -34,7 +34,7 @@ A gray, stripy log found in rivers, oceans, and on beaches. Can be stripped or c
 `upgrade_aquatic:river_button`
 `upgrade_aquatic:river_door`
  
-Red-brown planks crafted from River Logs. Can be crafted into slabs, stairs, fences, signs, pressure plates, trapdoors, fence gates, buttons, and doors. Works as a plank in recipes.
+Brown planks crafted from River Logs. Can be crafted into slabs, stairs, fences, signs, pressure plates, trapdoors, fence gates, buttons, and doors. Works as a plank in recipes.
 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/block/river_log.png) River Log
 `upgrade_aquatic:river_log`
