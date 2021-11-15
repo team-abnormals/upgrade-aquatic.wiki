@@ -52,4 +52,4 @@ River Saplings have a 10% chance of dropping from River Leaves. When placed, it 
 ### ![](https://github.com/team-abnormals/upgrade-aquatic/blob/main/src/main/resources/assets/upgrade_aquatic/textures/block/river_leaves.png) River Leaves
 `upgrade_aquatic:river_leaves`
  
-River Leaves have a 10% chance of dropping a River Sapling, and a 2% chance of dropping a [Stick](https://minecraft.fandom.com/wiki/Stick)
+River Leaves have a 10% chance of dropping a River Sapling, and a 2% chance of dropping a [Stick](https://minecraft.fandom.com/wiki/Stick).
